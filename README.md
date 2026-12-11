@@ -4,6 +4,7 @@ A containerized web application built with Flask and PostgreSQL, orchestrated wi
 
 ## Tech Stack
 
+- **Python / Flask**: web app with a database health-check endpoint
 - **PostgreSQL 15** — Database
 - **Docker & Docker Compose** — Containerization
 
