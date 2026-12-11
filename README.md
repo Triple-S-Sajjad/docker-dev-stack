@@ -4,7 +4,6 @@ A containerized web application built with Flask and PostgreSQL, orchestrated wi
 
 ## Tech Stack
 
-- **Python / Flask** — REST API
 - **PostgreSQL 15** — Database
 - **Docker & Docker Compose** — Containerization
 
